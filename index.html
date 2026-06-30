@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="utils.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico" />
+  </head>
+
+  <body>
+    <div class="container flex bg-black">
+      <div class="left rounded">
+        <img src="img/cross.svg" alt="Cross" id="cross" />
+        <div class="home bg-grey p-1 rounded">
+          <div class="logo">
+            <img
+              width="100"
+              src="img/logo.svg"
+              alt="Spotify Logo"
+            />
+          </div>
+          <ul>
+            <li>
+              <img class="invert" src="img/home.svg" alt="Home" />
+              <span>Home</span>
+            </li>
+            <li>
+              <img class="invert" src="img/search.svg" alt="Search" />
+              <span>Search</span>
+            </li>
+          </ul>
+        </div>
+        <div class="library bg-grey p-1 rounded">
+          <div class="heading">
+            <img src="img/playlist.svg" class="invert" alt="Playlist" />
+            <span> Your Library </span>
+          </div>
+          <div class="libraryList">
+            <ul class="songsList">
+              <!-- <li>
+                <div class="songCard">
+                  <div class="mainCnt">
+                    <div class="imgCnt">
+                      <img src="img/music.svg" class="invert" alt="Playlist" />
+                    </div>
+                    <div class="textCnt">
+                      <h3>Song 1</h3>
+                      <p>Artist 1</p>
+                    </div>
+                  </div>
+                  <div class="playCnt">
+                    <img class="invert" src="img/play.svg" alt="Play" />
+                  </div>
+                </div> 
+              </li> -->
+            </ul>
+          </div>
+
+          <div class="footer p-1">
+            <span>Legal</span>
+            <span>Safety &amp; Privacy Center</span>
+            <span>Privacy Policy</span>
+            <span>Cookies</span>
+            <span>About Ads</span>
+            <span>Accessibility</span>
+          </div>
+        </div>
+      </div>
+      <div class="right rounded">
+        <div class="header bg-grey p-1">
+          <div class="hamCnt">
+            <img
+              class="invert"
+              id="hamburger"
+              src="img/hamburger.svg"
+              alt="Ham"
+            />
+            <div class="nav">
+              <svg
+                class="invert"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                color="currentColor"
+                fill="none"
+                stroke="#141B34"
+                stroke-width="1.5"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path
+                  d="M13.5 16C13.5 16 10.5 13.054 10.5 12C10.5 10.9459 13.5 8 13.5 8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <svg
+                class="invert"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                color="currentColor"
+                fill="none"
+                stroke="#141B34"
+                stroke-width="1.5"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path
+                  d="M10.5 8C10.5 8 13.5 10.946 13.5 12C13.5 13.0541 10.5 16 10.5 16"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <div class="btn_holder">
+            <button class="btn signUp">Sign Up</button>
+            <button class="btn logIn">Log In</button>
+          </div>
+        </div>
+        <div class="playlistsHolder bg-grey p-1">
+          <h1>Spotify Playlists</h1>
+          <div class="cardCnt">
+            <div data-album="a" class="card">
+              <div class="imgCnt">
+                <svg
+                  width="64"
+                  height="64"
+                  viewBox="0 0 64 64"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <circle cx="32" cy="32" r="32" fill="#1DB954" />
+                  <path d="M43 32L26 42.3923V21.6077L43 32Z" fill="black" />
+                </svg>
+                <img
+                  src="https://i.scdn.co/image/ab67616d00001e02ddbbd19c853dffcc23e894ff"
+                  alt="Happy Hits"
+                />
+              </div>
+
+              <div class="textCnt">
+                <h2>Happy Hits</h2>
+                <p>
+                  Get your daily dose of happiness with these upbeat tracks!
+                </p>
+              </div>
+            </div>
+            <div data-album="b" class="card">
+              <div class="imgCnt">
+                <svg
+                  width="64"
+                  height="64"
+                  viewBox="0 0 64 64"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <circle cx="32" cy="32" r="32" fill="#1DB954" />
+                  <path d="M43 32L26 42.3923V21.6077L43 32Z" fill="black" />
+                </svg>
+                <img
+                  src="https://i.scdn.co/image/ab67616d00001e02ddbbd19c853dffcc23e894ff"
+                  alt="Happy Hits"
+                />
+              </div>
+
+              <div class="textCnt">
+                <h2>Happy Hits</h2>
+                <p>
+                  Get your daily dose of happiness with these upbeat tracks!
+                </p>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+        <div class="rightFooter">
+          <div class="controlFooter">
+            <div id="songDetails1">
+              <span class="songName">Song Name</span>
+              <span class="songArtist">Song Artist</span>
+            </div>
+            <div class="mainControls">
+              <img id="prevSong" src="img/prevsong.svg" alt="Previous Song" />
+              <img id="playPause" src="img/play.svg" alt="Play" />
+              <img id="nextSong" src="img/nextsong.svg" alt="Next Song" />
+            </div>
+            <div id="songDetails2">
+              
+              <span class="songTime">0:00 / 0:00</span>
+              <div class="volCtrl">
+                <img id="volume" src="img/volume.svg" alt="Volume" />
+                <input type="range" id="volumeSlider" min="0" max="100" value="50">
+              </div>
+              
+            </div>
+          </div>
+          <div id="seekBarCnt">
+            <div class="circle"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
