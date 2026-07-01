@@ -73,9 +73,9 @@ async function getSongsList() {
 async function getAlbums() {
   console.log(
       "Fetching albums list:",
-      `http://127.0.0.1:5500/songs_final`,
+      `/songs_final`,
     );
-  let fetched = await fetch(`http://127.0.0.1:5500/songs_final`);
+  let fetched = await fetch(`/songs_final`);
   let raw_data = await fetched.text();
 
   let div = document.createElement("div");
