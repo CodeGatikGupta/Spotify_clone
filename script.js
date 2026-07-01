@@ -45,9 +45,9 @@ const playThisSong = (songName) => {
 async function getSongsList() {
   console.log(
     "Fetching songs list for album:",
-    `http://127.0.0.1:5500/songs_final/${crrAlbum}`,
+    `/songs_final/${crrAlbum}`,
   );
-  let fetched = await fetch(`http://127.0.0.1:5500/songs_final/${crrAlbum}`);
+  let fetched = await fetch(`/songs_final/${crrAlbum}`);
   let raw_data = await fetched.text();
 
   let div = document.createElement("div");
